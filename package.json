@@ -1,0 +1,13 @@
+{
+  "name": "vechir-u-kadri-lab9",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i tailwind.input.css -o tailwind.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.0",
+    "tailwindcss": "4.3.0",
+    "prettier": "3.10.3",
+    "prettier-plugin-tailwindcss": "0.8.1"
+  }
+}
