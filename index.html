@@ -10,6 +10,8 @@
     <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
     <link rel="stylesheet" href="tailwind.css">
     <link rel="stylesheet" href="custom-styles.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script defer src="assets/js/validation.js"></script>
     <script defer src="quiz.js"></script>
     <script defer src="navigation.js"></script>
     <script defer src="weather.js"></script>
@@ -65,6 +67,7 @@
                 >Вибір навмання</a>
             </div>
           </details>
+          <a href="#feedback" class="hover:text-honey flex min-h-11 items-center">Написати</a>
           <a title="Кінозал" class="hover:text-honey focus-visible:text-honey flex min-h-11 items-center transition-colors"
             href="#film"
             >Кінозал</a>
@@ -486,6 +489,59 @@
           <a title="Підібрати два фільми" class="bg-honey text-night mt-3 inline-flex min-h-12 items-center justify-center rounded-lg px-6 py-3 font-bold transition hover:bg-[#ffd08c] active:scale-95" href="#pick">Підібрати два фільми</a>
         </div>
       </section>
+      <section id="feedback" aria-labelledby="feedback-title" class="wrap7">
+        <div class="feedback-layout">
+          <div class="intro9">
+            <p class="text-honey font-bold">ЗВОРОТНИЙ ЗВ’ЯЗОК</p>
+            <h2 id="feedback-title" class="font-display font-extrabold">Якого фільму бракує?</h2>
+            <p class="text-soft">Порадь стрічку для наступної добірки або розкажи, як зробити підбір зручнішим.</p>
+            <div class="ticket9" aria-hidden="true">
+              <span class="icon icon-film"></span><b>Вечір у кадрі</b><span>ЗАЛ 09</span>
+            </div>
+            <details id="privacy">
+              <summary class="text-honey">Політика конфіденційності</summary>
+              <p>Це навчальна форма. Сторінка перевіряє дані лише в браузері, не зберігає й не передає їх на сервер. Для перевірки використовуй вигадані контакти.</p>
+            </details>
+          </div>
+          <form id="feedback-form" class="bg-surface rounded-2xl grid grid-cols-1 sm:grid-cols-2 gap-6" novalidate>
+            <p class="wide text-soft text-sm">Усі поля обов’язкові. Це демоверсія, дані залишаються у браузері.</p>
+            <div>
+              <label for="name">Ім’я</label>
+              <input required id="name" name="name" autocomplete="name" type="text" minlength="2" maxlength="60" placeholder="Марія" aria-describedby="nameError" aria-invalid="false">
+              <p id="nameError" aria-live="polite"></p>
+            </div>
+            <div>
+              <label for="phone">Телефон</label>
+              <input required id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+380501234567" aria-invalid="false" aria-describedby="phoneError">
+              <p id="phoneError" aria-live="polite"></p>
+            </div>
+            <div class="wide">
+              <label for="email">Електронна пошта</label>
+              <input required id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="maria@example.com" aria-describedby="emailError" aria-invalid="false">
+              <p id="emailError" aria-live="polite"></p>
+            </div>
+            <div class="wide">
+              <label for="message">Повідомлення <span id="counter">0 / 1000</span></label>
+              <textarea required id="message" name="message" rows="3" minlength="10" maxlength="1000" aria-invalid="false" aria-describedby="messageError counter" placeholder="Напиши щонайменше 10 символів"></textarea>
+              <p id="messageError" aria-live="polite"></p>
+            </div>
+            <div class="wide">
+              <label class="consent9" for="consent"><input required type="checkbox" id="consent" name="consent" aria-describedby="consentError" aria-invalid="false">Погоджуюся з політикою конфіденційності</label>
+              <p id="consentError" aria-live="polite"></p>
+            </div>
+            <button type="submit" disabled class="wide bg-honey text-night rounded-lg min-h-12 font-bold hover:bg-[#ffd08c]">Надіслати <span aria-hidden="true">↗</span></button>
+            <noscript>Увімкни JavaScript для перевірки форми.</noscript>
+          </form>
+        </div>
+        <dialog id="confirmation" aria-labelledby="confirmation-title" aria-describedby="confirmation-text">
+          <div>
+            <span aria-hidden="true">✓</span>
+            <h3 id="confirmation-title" class="font-display text-2xl font-bold">Перевірку пройдено</h3>
+            <p id="confirmation-text" class="text-soft">Усі поля заповнено правильно. Це демонстрація, тому повідомлення не надіслано.</p>
+            <button type="button" autofocus class="bg-honey text-night rounded-lg min-h-12 font-bold">Закрити</button>
+          </div>
+        </dialog>
+      </section>
     </main>
     <footer class="border-line bg-surface border-t">
       <div
@@ -512,6 +568,7 @@
           <a title="Часті запитання" class="hover:text-honey focus-visible:text-honey flex min-h-11 items-center transition-colors"
             href="#faq"
             >Часті запитання</a>
+          <a href="#feedback" class="hover:text-honey flex min-h-11 items-center">Зворотний зв’язок</a>
           <a title="На початок ↑" class="hover:text-honey focus-visible:text-honey flex min-h-11 items-center transition-colors"
             href="#top"
             >На початок ↑</a>
