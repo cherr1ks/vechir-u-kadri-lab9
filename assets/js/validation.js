@@ -16,7 +16,8 @@
     return namePattern.test(name) ? "" : "Використай літери, пробіл, апостроф або дефіс між словами.";
   }
   function validateEmail(value) {
-    return emailPattern.test(value.trim()) ? "" : "Вкажи адресу у форматі name@example.com.";
+    const address = value.trim();
+    return address.split("@")[0].length <= 64 && emailPattern.test(address) ? "" : "Вкажи адресу у форматі name@example.com.";
   }
   function validatePhone(value) {
     return phonePattern.test(value) ? "" : "Введи +380 і ще 9 цифр без пробілів.";
@@ -52,6 +53,8 @@
     const next = phone.value.slice(0, phone.selectionStart) + e.data + phone.value.slice(phone.selectionEnd);
     if (!/^\+?\d*$/.test(next) || next.replace(/^0/, "+380").length > 13) {
       e.preventDefault();
+      // При невдалій заміні всього номера не залишаємо старий контакт.
+      if (phone.selectionStart === 0 && phone.selectionEnd === phone.value.length) phone.value = "";
       if (!validatePhone(phone.value)) return;
       touched.add(phone);
       render(phone, validatePhone(next) || "Перевір формат номера.");
