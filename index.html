@@ -507,29 +507,29 @@
             <p class="wide text-soft text-sm">Усі поля обов’язкові. Для проби введи вигадані контакти. Дані не надсилаються.</p>
             <div>
               <label for="name">Ім’я</label>
-              <input required id="name" name="name" autocomplete="name" type="text" minlength="2" maxlength="60" placeholder="Марія" aria-describedby="nameError" aria-invalid="false">
+              <input required id="name" class="block w-full min-h-12 mt-[.4rem] rounded-[.6rem] border border-[#70809a] bg-night px-[.85rem] py-[.72rem] text-base text-white transition-colors duration-150 focus:border-honey focus-visible:ring-2 focus-visible:ring-honey focus-visible:ring-offset-2 focus-visible:ring-offset-night aria-invalid:border-[#ff9393] aria-invalid:focus:border-[#ff9393] aria-invalid:shadow-[0_0_0_1px_#ff9393] data-valid:border-[#72dfb8] data-valid:focus:border-[#72dfb8] motion-reduce:transition-none" name="name" autocomplete="name" type="text" minlength="2" maxlength="60" placeholder="Марія" aria-describedby="nameError" aria-invalid="false">
               <p id="nameError" aria-live="polite"></p>
             </div>
             <div>
               <label for="phone">Телефон</label>
-              <input required id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+380501234567" aria-invalid="false" aria-describedby="phoneError">
+              <input required id="phone" class="block w-full min-h-12 mt-[.4rem] rounded-[.6rem] border border-[#70809a] bg-night px-[.85rem] py-[.72rem] text-base text-white transition-colors duration-150 focus:border-honey focus-visible:ring-2 focus-visible:ring-honey focus-visible:ring-offset-2 focus-visible:ring-offset-night aria-invalid:border-[#ff9393] aria-invalid:focus:border-[#ff9393] aria-invalid:shadow-[0_0_0_1px_#ff9393] data-valid:border-[#72dfb8] data-valid:focus:border-[#72dfb8] motion-reduce:transition-none" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+380501234567" aria-invalid="false" aria-describedby="phoneError">
               <p id="phoneError" aria-live="polite"></p>
             </div>
             <div class="wide">
               <label for="email">Електронна пошта</label>
-              <input required id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="maria@example.com" aria-describedby="emailError" aria-invalid="false">
+              <input required id="email" class="block w-full min-h-12 mt-[.4rem] rounded-[.6rem] border border-[#70809a] bg-night px-[.85rem] py-[.72rem] text-base text-white transition-colors duration-150 focus:border-honey focus-visible:ring-2 focus-visible:ring-honey focus-visible:ring-offset-2 focus-visible:ring-offset-night aria-invalid:border-[#ff9393] aria-invalid:focus:border-[#ff9393] aria-invalid:shadow-[0_0_0_1px_#ff9393] data-valid:border-[#72dfb8] data-valid:focus:border-[#72dfb8] motion-reduce:transition-none" name="email" type="email" autocomplete="email" maxlength="254" placeholder="maria@example.com" aria-describedby="emailError" aria-invalid="false">
               <p id="emailError" aria-live="polite"></p>
             </div>
             <div class="wide">
               <label for="message">Повідомлення <span id="counter">0 / 1000</span></label>
-              <textarea required id="message" name="message" rows="3" minlength="10" maxlength="1000" aria-invalid="false" aria-describedby="messageError counter" placeholder="Напиши щонайменше 10 символів"></textarea>
+              <textarea required id="message" class="block w-full min-h-12 mt-[.4rem] rounded-[.6rem] border border-[#70809a] bg-night px-[.85rem] py-[.72rem] text-base text-white transition-colors duration-150 focus:border-honey focus-visible:ring-2 focus-visible:ring-honey focus-visible:ring-offset-2 focus-visible:ring-offset-night aria-invalid:border-[#ff9393] aria-invalid:focus:border-[#ff9393] aria-invalid:shadow-[0_0_0_1px_#ff9393] data-valid:border-[#72dfb8] data-valid:focus:border-[#72dfb8] motion-reduce:transition-none" name="message" rows="3" minlength="10" maxlength="1000" aria-invalid="false" aria-describedby="messageError counter" placeholder="Напиши щонайменше 10 символів"></textarea>
               <p id="messageError" aria-live="polite"></p>
             </div>
             <div class="wide">
-              <label class="consent9" for="consent"><input required type="checkbox" id="consent" name="consent" aria-describedby="consentError" aria-invalid="false">Погоджуюся з політикою конфіденційності</label>
+              <label class="consent9" for="consent"><input required type="checkbox" class="focus-visible:ring-2 focus-visible:ring-honey" id="consent" name="consent" aria-describedby="consentError" aria-invalid="false">Погоджуюся з політикою конфіденційності</label>
               <p id="consentError" aria-live="polite"></p>
             </div>
-            <button type="submit" disabled class="wide bg-honey text-night rounded-lg min-h-12 font-bold hover:bg-[#ffd08c]">Надіслати <span aria-hidden="true">↗</span></button>
+            <button type="submit" disabled class="wide bg-honey text-night rounded-lg min-h-12 font-bold transition-colors focus-visible:ring-2 focus-visible:ring-white motion-reduce:transition-none hover:bg-[#ffd08c]">Надіслати <span aria-hidden="true">↗</span></button>
             <noscript>Увімкни JavaScript для перевірки форми.</noscript>
           </form>
         </div>

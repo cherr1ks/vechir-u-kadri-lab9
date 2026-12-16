@@ -20,11 +20,8 @@
 #feedback-form>* {min-width:0}
 #feedback-form .wide {grid-column:1/-1}
 #feedback-form label {display:block;font-weight:600;font-size:.95rem}
-#feedback-form :is(input:not([type=checkbox]),textarea) {width:100%;display:block;background:#101521;color:#fff;border:1px solid #70809a;border-radius:.6rem;margin-top:.4rem;padding:.72rem .85rem;min-height:48px;font-size:1rem}
 #feedback-form textarea {resize:vertical}
 #feedback-form ::placeholder {color:#a8b4c8;opacity:1}
-#feedback-form [aria-invalid=true]:is(input,textarea) {border-color:#ff9393;box-shadow:0 0 0 1px #ff9393}
-#feedback-form [data-valid]:is(input,textarea) {border-color:#72dfb8}
 #feedback-form [aria-live]:not(:empty) {color:#ffadad;font-size:.85rem;margin-top:.38rem;overflow-wrap:anywhere}
 #feedback-form [data-valid]+[aria-live] {color:#84e7c3}
 #feedback-form .consent9 {display:flex;gap:.7rem;min-height:44px;align-items:center;cursor:pointer;font-weight:400}
